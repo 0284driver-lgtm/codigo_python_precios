@@ -1,12 +1,11 @@
 #----------------------------------------------------------
-# Fase 5 – Componente práctico - Prácticas Simuladas-------
+# Fase 5 – evalucion final-------
 
 # Estudiante: FRANCY ELENA RESTREPO FLOREZ----------------
 # Grupo: Estudiante 213022_240 ----------------------------
 # Programa: FUNDAMENTOS DE PROGRAMACION - 213022A_2201 ----
 # Escuela: ECBTI ------------------------------------------
 # Ingeniería Industrial -----------------------------------
-# Código Fuente: Ejercicio práctico con apoyo de IA--------
 # *********************************************************
 
 # ---------------------------------------------------------
